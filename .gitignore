@@ -1,4 +1,7 @@
 .venv/
 .agents/
+__pycache__
 AGENTS.md
 *.csv
+*.mp4
+artigo/
